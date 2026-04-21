@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Xadan - Consultoría en gestión de riesgos y seguridad corporativa</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configuración de Tailwind (colores personalizados opcionales)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'blue-midnight': '#0a1e3a', // azul medianoche
+            'gray-graphite': '#3b3f46', // gris grafito
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+  <!-- Header / Navegación -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur bg-white border-b border-gray-200">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center space-x-3">
+          <span class="text-xl font-semibold text-gray-900">Xadan</span>
+          <span class="text-sm text-gray-500 hidden sm:block">Pacta Sunt Servanda</span>
+        </div>
+        <nav class="hidden md:flex space-x-6">
+          <a href="#hero" class="text-gray-700 hover:text-blue-600 px-1">Inicio</a>
+          <a href="#servicios" class="text-gray-700 hover:text-blue-600 px-1">Servicios</a>
+          <a href="#sobre-mi" class="text-gray-700 hover:text-blue-600 px-1">Sobre mí</a>
+          <a href="#contacto" class="text-gray-700 hover:text-blue-600 px-1">Contacto</a>
+        </nav>
+        <div class="md:hidden">
+          <!-- Botón de menú para móvil (no funcional completo para SPA, solo visual) -->
+          <button aria-label="Abrir menú" class="text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-600">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="min-h-screen flex items-center">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12 items-center py-20">
+        <div>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-gray-900 mb-4">
+            Consultoría en gestión de riesgos y seguridad corporativa
+          </h1>
+          <p class="text-xl text-gray-700 mb-6">
+            Ofrezco estrategias prácticas y éticas para salvaguardar tu negocio frente a incertidumbres y amenazas.
+          </p>
+          <p class="text-lg text-gray-600 mb-8">
+            <span class="font-semibold">Lema:</span> Pacta Sunt Servanda. Cumplimos lo prometido con rigor, transparencia y resultados.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#contacto" class="inline-flex items-center justify-center px-6 py-3 bg-blue-midnight text-white font-semibold rounded-md shadow hover:bg-blue-700 transition">
+              Pedir una consulta
+            </a>
+            <a href="#servicios" class="inline-flex items-center justify-center px-6 py-3 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50 transition">
+              Ver servicios
+            </a>
+          </div>
+        </div>
+        <div class="hidden md:block">
+          <div class="rounded-xl border border-gray-200 p-6 bg-white shadow-md">
+            <div class="h-80 w-full bg-gradient-to-br from-blue-600 to-gray-100 rounded-md flex items-center justify-center">
+              <!-- Placeholder visual (puedes reemplazar por un gráfico) -->
+              <span class="text-white text-xl font-semibold">Gráfico de riesgos</span>
+            </div>
+            <p class="mt-4 text-sm text-gray-500">Visualización conceptual de gestión de riesgos y controles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-16 border-t border-gray-200">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-extrabold text-gray-900">Servicios</h2>
+        <p class="text-gray-600">Análisis, ética y tecnología para la gestión de riesgos y seguridad corporativa.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Servicio 1: Análisis de riesgos -->
+        <article class="border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-3">
+              <span class="h-9 w-9 rounded-full bg-blue-midnight text-white flex items-center justify-center font-semibold">R</span>
+              <h3 class="text-lg font-semibold text-gray-800">Análisis de riesgos</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 mb-4">Identificación, evaluación y priorización de riesgos estratégicos, operativos y de cumplimiento.</p>
+          <ul class="list-disc list-inside text-gray-600">
+            <li>Mapeo de activos críticos</li>
+            <li>Modelos de impacto y probabilidad</li>
+            <li>Planes de mitigación y contingencia</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 2: Ética -->
+        <article class="border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-3">
+              <span class="h-9 w-9 rounded-full bg-blue-midnight text-white flex items-center justify-center font-semibold">É</span>
+              <h3 class="text-lg font-semibold text-gray-800">Ética y cumplimiento</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 mb-4">Programas de ética, cumplimiento regulatorio y cultura organizacional responsable.</p>
+          <ul class="list-disc list-inside text-gray-600">
+            <li>Políticas y códigos de conducta</li>
+            <li>Capacitación y training</li>
+            <li>Auditoría ética y monitoreo continuo</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 3: Tecnología -->
+        <article class="border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-3">
+              <span class="h-9 w-9 rounded-full bg-blue-midnight text-white flex items-center justify-center font-semibold">T</span>
+              <h3 class="text-lg font-semibold text-gray-800">Tecnología</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 mb-4">Soluciones tecnológicas para gestión de riesgos, seguridad de la información y continuidad.</p>
+          <ul class="list-disc list-inside text-gray-600">
+            <li>Herramientas de monitoreo</li>
+            <li>Controles de acceso y cifrado</li>
+            <li>Plan de respuesta a incidentes</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="sobre-mi" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 items-center">
+        <div class="md:col-span-1">
+          <div class="rounded-full h-48 w-48 bg-gradient-to-br from-blue-600 to-gray-200 mx-auto md:mx-0" aria-label="Foto de perfil">
+            <!-- Placeholder de avatar -->
+            <span class="sr-only">Avatar</span>
+          </div>
+        </div>
+        <div class="md:col-span-2">
+          <h2 class="text-2xl font-extrabold text-gray-900 mb-2">Sobre mí</h2>
+          <p class="text-gray-700 mb-4">
+            Soy Xadan, consultor independiente en gestión de riesgos y seguridad corporativa. Trabajo con enfoque pragmático y ético, ayudando a las organizaciones a identificar amenazas, priorizar acciones y construir capacidades sostenibles.
+          </p>
+          <p class="text-gray-700">
+            Mi experiencia abarca análisis de riesgos, cumplimiento, gobernanza y soluciones tecnológicas aplicadas a entornos corporativos complejos. Colaboro estrechamente con equipos ejecutivos y de operaciones para lograr resultados medibles.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section id="contacto" class="py-16">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mx-auto bg-white p-6 border border-gray-200 rounded-lg shadow-sm">
+        <h2 class="text-2xl font-extrabold text-gray-900 mb-4">Contacto</h2>
+        <p class="text-gray-600 mb-6">¿Listo para empezar? Envíame tus datos y te contactaré para una consulta.</p>
+        <form id="contacto-form" class="grid md:grid-cols-2 gap-4" method="post" action="#">
+          <div class="md:col-span-1">
+            <label for="nombre" class="block text-sm font-medium text-gray-700">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required
+                   class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-blue-600 focus:border-blue-600"
+                   placeholder="Tu nombre" />
+          </div>
+          <div class="md:col-span-1">
+            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+            <input type="email" id="email" name="email" required
+                   class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-blue-600 focus:border-blue-600"
+                   placeholder="tu@ejemplo.com" />
+          </div>
+          <div class="md:col-span-2">
+            <label for="asunto" class="block text-sm font-medium text-gray-700">Asunto</label>
+            <input type="text" id="asunto" name="asunto"
+                   class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-blue-600 focus:border-blue-600"
+                   placeholder="Asunto de tu consulta" />
+          </div>
+          <div class="md:col-span-2">
+            <label for="mensaje" class="block text-sm font-medium text-gray-700">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required
+                      class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-blue-600 focus:border-blue-600"
+                      placeholder="Describe tu necesidad, objetivos o preguntas"></textarea>
+          </div>
+          <div class="md:col-span-2">
+            <button type="submit"
+                    class="inline-flex items-center justify-center w-full px-6 py-3 bg-blue-midnight text-white font-semibold rounded-md hover:bg-blue-700 transition">
+              Enviar mensaje
+            </button>
+          </div>
+        </form>
+        <p id="form-status" class="mt-4 text-sm text-gray-600" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-gray-200 mt-8">
+    <div class="container mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm text-gray-600 text-center">
+      © 2026 Xadan. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- Scripts: navegación suave y validación simple del formulario -->
+  <script>
+    // Navegación suave para enlaces internos
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Formulario de contacto: validación básica y simulación de envío
+    const form = document.getElementById('contacto-form');
+    const statusEl = document.getElementById('form-status');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Simple validación
+      const nombre = document.getElementById('nombre').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const mensaje = document.getElementById('mensaje').value.trim();
+
+      if (!nombre || !email || !mensaje) {
+        statusEl.textContent = 'Por favor completa tu nombre, email y un mensaje.';
+        statusEl.style.color = '#a11';
+        return;
+      }
+
+      // Simulación de envío (reemplazar con fetch si se tiene endpoint)
+      statusEl.textContent = 'Enviando...';
+      statusEl.style.color = '#555';
+      setTimeout(() => {
+        statusEl.textContent = '¡Gracias! Tu mensaje ha sido recibido. Responderé pronto.';
+        statusEl.style.color = '#1e40af';
+        form.reset();
+      }, 800);
+    });
+  </script>
+</body>
+</html>
